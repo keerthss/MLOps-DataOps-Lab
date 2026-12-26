@@ -1,4 +1,3 @@
-\# MLOps DataOps Lab
+# MLOps DataOps Lab
 
-This project is developed by Student B.
-
+This project is developed collaboratively by Student B and Student C.
