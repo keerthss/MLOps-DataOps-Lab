@@ -1,5 +1,5 @@
-def register(username, password):
-    print("Registration Successful")
-    print("Username:", keerthana)
+def register(username, password, email):
+    print("User registered successfully:", username)
+    print("Email:", email)
 
-register("student1", "pass123")
+register("keerthana", "1234", "user@gmail.com")
